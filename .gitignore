@@ -57,3 +57,6 @@ Thumbs.db
 .nyc_output/
 .babel_cache/
 .parcel-cache/
+
+# Docker DB data
+postgres/
